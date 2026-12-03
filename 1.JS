@@ -42,7 +42,7 @@ function prosesPenarikan(npm, kelas, saldo, nominalTarik) {
     }
 }
 
-// Uji coba eksekusi
-prosesPenarikan("NPM_ANDA", "A", 500000, 0);
-prosesPenarikan("NPM_ANDA", "A", 500000, 750000);
-prosesPenarikan("NPM_ANDA", "A", 500000, 200000);
+
+prosesPenarikan("2608_NOEL", "A", 500000, 0);
+prosesPenarikan("2608_NOEL", "A", 500000, 750000);
+prosesPenarikan("2608_NOEL", "A", 500000, 200000);
